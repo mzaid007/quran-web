@@ -64,7 +64,7 @@ A modern, responsive, and ad-free Quran web application built with **React**, **
 
 ### Prerequisites
 
-- Node.js (v18 or higher)
+- Node.js (v20 or higher)
 - npm or pnpm
 
 ### Installation
