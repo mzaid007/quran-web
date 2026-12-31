@@ -86,4 +86,4 @@ DATABASE_URL=postgres://user:password@ep-sample-pooler.us-east-2.aws.neon.tech/n
 
 ## License
 
-Open-source and free for personal and community use.
+This project is licensed under the **GNU Affero General Public License v3.0 (AGPL-3.0)**. See the [LICENSE](LICENSE) file for details.
