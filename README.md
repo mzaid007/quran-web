@@ -1,5 +1,18 @@
 # Al-Qur'an Web (القرآن الكريم)
 
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Vercel-0d9488?style=flat-square&logo=vercel&logoColor=white)](https://quran-web-ruddy.vercel.app)
+[![License: AGPL-3.0](https://img.shields.io/github/license/mzaid007/quran-web?style=flat-square&color=1E978A)](LICENSE)
+[![Last Commit](https://img.shields.io/github/last-commit/mzaid007/quran-web?style=flat-square&color=0d9488)](https://github.com/mzaid007/quran-web/commits/main)
+[![GitHub Stars](https://img.shields.io/github/stars/mzaid007/quran-web?style=flat-square&color=eab308)](https://github.com/mzaid007/quran-web/stargazers)
+[![GitHub Issues](https://img.shields.io/github/issues/mzaid007/quran-web?style=flat-square&color=14b8a6)](https://github.com/mzaid007/quran-web/issues)
+
+![React 19](https://img.shields.io/badge/React-19-20232a?style=flat-square&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-3.4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Neon PostgreSQL](https://img.shields.io/badge/Neon-PostgreSQL-00E599?style=flat-square&logo=postgresql&logoColor=001E2B)
+![PWA](https://img.shields.io/badge/PWA-Ready-5A0FC8?style=flat-square&logo=pwa&logoColor=white)
+
 A modern, responsive, and ad-free Quran web application built with **React**, **Vite**, **TypeScript**, and **Tailwind CSS**.
 
 ---
